@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sujit Pramanik | Futuristic Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Sujit Pramanik, B.Tech CSE (AI & ML) student and Developer.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Background glow effect that follows mouse -->
+    <div class="bg-glow" id="bgGlow"></div>
+
+    <nav class="navbar glass">
+        <div class="logo">S<span class="neon-text">P</span>.</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content reveal">
+                <h2 class="greeting">Hello, Identity Verified:</h2>
+                <h1 class="name glow-text">Sujit <br>Pramanik</h1>
+                <p class="role">Developer & <span class="neon-cyan">AI/ML</span> Enthusiast</p>
+                <div class="hero-details">
+                    <p><i class="fas fa-map-marker-alt"></i> Durgapur, West Bengal (713212)</p>
+                </div>
+                <div class="action-btns">
+                    <a href="#contact" class="btn primary-btn"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+                    <a href="#projects" class="btn secondary-btn"><i class="fas fa-code"></i> View Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/sujitpramanik017-afk/sujitpramanik.gihub.io" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sujit-pramanik-756173366/" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:sujitpramanik017@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-container reveal" style="transition-delay: 200ms;">
+                <div class="image-wrapper glass-border">
+                    <img src="assets/profile.jpg" alt="Sujit Pramanik" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="fallback-avatar" style="display:none;">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <h2 class="section-title reveal">System Information <span class="neon-magenta">///</span> <span class="light-text">About Me</span></h2>
+            <div class="about-content glass card reveal box-glow">
+                <div class="about-text">
+                    <p>Accessing user data... I am <span class="highlight bold-text">Sujit Pramanik</span>, a passionate student pursuing B.Tech in Computer Science and Engineering specializing in <span class="highlight">Artificial Intelligence and Machine Learning</span>.</p>
+                    <p>I am driven by exploring new technologies and AI tools to build futuristic, high-performance applications. With a foundation in modern web development and algorithmic thinking, I constantly strive to craft reliable and responsive digital experiences. Additionally, I specialize in providing <span class="highlight bold-text">Service Automation</span> solutions using <span class="highlight neon-cyan">n8n</span> to streamline complex workflows.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title reveal">Capabilities <span class="neon-cyan">///</span> <span class="light-text">Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category glass card reveal hover-neon-box">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-info"><span class="skill-name">Python</span><span class="skill-pct">85%</span></div>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-pct">75%</span></div>
+                            <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span class="skill-name">Java (Basic)</span><span class="skill-pct">50%</span></div>
+                            <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category glass card reveal hover-neon-box delay-100">
+                    <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-info"><span class="skill-name">HTML5</span><span class="skill-pct">90%</span></div>
+                            <div class="progress-bar"><div class="progress bg-magenta" style="width: 90%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span class="skill-name">CSS3</span><span class="skill-pct">85%</span></div>
+                            <div class="progress-bar"><div class="progress bg-magenta" style="width: 85%;"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info"><span class="skill-name">WordPress</span><span class="skill-pct">70%</span></div>
+                            <div class="progress-bar"><div class="progress bg-magenta" style="width: 70%;"></div></div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- New Service Automation Skill Block -->
+                <div class="skill-category glass card reveal hover-neon-box delay-200" style="grid-column: 1 / -1;">
+                    <h3><i class="fas fa-cogs"></i> Automation Services</h3>
+                    <ul class="skill-list" style="margin-top: 1rem;">
+                        <li>
+                            <div class="skill-info"><span class="skill-name">n8n Automation Engine</span><span class="skill-pct">Professional</span></div>
+                            <div class="progress-bar"><div class="progress bg-cyan" style="width: 95%; background-color: var(--neon-cyan); box-shadow: 0 0 10px var(--neon-cyan);"></div></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <h2 class="section-title reveal">Knowledge Base <span class="neon-magenta">///</span> <span class="light-text">Education</span></h2>
+            <div class="timeline reveal">
+                <div class="timeline-item glass card hover-lift timeline-glow">
+                    <div class="timeline-dot dot-cyan"></div>
+                    <div class="timeline-date">2025 - 2028</div>
+                    <h3 class="timeline-title">B.Tech in CSE (AI & ML)</h3>
+                    <p class="timeline-inst">SETGOI</p>
+                    <p class="timeline-desc">Affiliated to Maulana Abul Kalam Azad University of Technology.</p>
+                </div>
+                <div class="timeline-item glass card hover-lift timeline-glow delay-100">
+                    <div class="timeline-dot dot-magenta"></div>
+                    <div class="timeline-date">2025</div>
+                    <h3 class="timeline-title">Higher Secondary</h3>
+                    <p class="timeline-inst">Turka High School, WBCHSE</p>
+                    <p class="timeline-desc">Completed with 80% marks.</p>
+                </div>
+                <div class="timeline-item glass card hover-lift timeline-glow delay-200">
+                    <div class="timeline-dot dot-cyan"></div>
+                    <div class="timeline-date">2023</div>
+                    <h3 class="timeline-title">Secondary</h3>
+                    <p class="timeline-inst">Turka High School, WBBSE</p>
+                    <p class="timeline-desc">Completed with 74.57% marks.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <h2 class="section-title reveal">Deployments <span class="neon-cyan">///</span> <span class="light-text">Projects</span></h2>
+            <div class="project-grid">
+                
+                <div class="project-card glass card reveal hover-glow-cyan tilt">
+                    <div class="project-content">
+                        <div class="project-icon icon-cyan"><i class="fas fa-id-badge"></i></div>
+                        <h3 class="project-title">Personal Portfolio Website</h3>
+                        <p class="project-desc">Designed and developed a responsive personal portfolio website to showcase skills, projects, and contact details with a futuristic theme.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span><span>CSS3</span><span>JS</span>
+                        </div>
+                        <a href="https://sujitpramanik.gihub.io" target="_blank" class="project-link">Initialize Link <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass card reveal hover-glow-magenta tilt delay-100">
+                    <div class="project-content">
+                        <div class="project-icon icon-magenta"><i class="fas fa-hamburger"></i></div>
+                        <h3 class="project-title">Restaurant Website</h3>
+                        <p class="project-desc">Created a dynamic restaurant website using WordPress with menu display, contact section, and responsive design.</p>
+                        <div class="project-tags">
+                            <span>WordPress</span><span>CMS</span>
+                        </div>
+                        <a href="#" class="project-link disabled">Internal Network Only</a>
+                    </div>
+                </div>
+
+                <div class="project-card glass card reveal hover-glow-cyan tilt delay-200">
+                    <div class="project-content">
+                        <div class="project-icon icon-cyan"><i class="fas fa-qrcode"></i></div>
+                        <h3 class="project-title">QR Code Generator</h3>
+                        <p class="project-desc">Developed a Python-based application to generate QR codes for text and URLs swiftly and securely.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>App</span>
+                        </div>
+                        <a href="#" class="project-link disabled">Offline Module</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <h2 class="section-title reveal">Secure Channel <span class="neon-magenta">///</span> <span class="light-text">Contact Me</span></h2>
+            <div class="contact-container reveal">
+                <div class="contact-info glass card box-glow-magenta">
+                    <h3>Comm Link Established</h3>
+                    <p class="contact-sub">I am currently open to new opportunities. Reach out via the secure channel or direct comms below.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-text">
+                                <span>Voice Comm</span>
+                                <a href="tel:+916294520901">+91 6294520901</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-text">
+                                <span>Direct Mail</span>
+                                <a href="mailto:sujitpramanik017@gmail.com">sujitpramanik017@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-text">
+                                <span>Coordinates</span>
+                                <p>713212, Durgapur, WB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container glass card box-glow-cyan">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Identifier (Name) <span class="required">*</span></label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Return Address (Email) <span class="required">*</span></label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required placeholder=" " rows="4"></textarea>
+                            <label for="message">Transmission Payload (Message) <span class="required">*</span></label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn" id="submitBtn">
+                            <span class="btn-text">Transmit Signal <i class="fas fa-paper-plane"></i></span>
+                            <div class="loader" id="submitLoader" style="display:none;"></div>
+                        </button>
+                    </form>
+                    <div id="formMessage" class="form-message">Transmission Successful. Let's connect!</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-logo">S<span class="neon-text">P</span>.</div>
+            <p>&copy; 2026 Sujit Pramanik. All rights reversed. Built with HTML, CSS, & JS.</p>
+        </div>
+    </footer>
+
+    <!-- EmailJS script -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
